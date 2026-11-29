@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1352-product-of-the-last-k-numbers](https://github.com/yashikaarora09/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2029-stone-game-ix](https://github.com/yashikaarora09/Leetcode/tree/master/2029-stone-game-ix) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/yashikaarora09/Leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
+| [3360-stone-removal-game](https://github.com/yashikaarora09/Leetcode/tree/master/3360-stone-removal-game) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/yashikaarora09/Leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/yashikaarora09/Leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/yashikaarora09/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0999-available-captures-for-rook](https://github.com/yashikaarora09/Leetcode/tree/master/0999-available-captures-for-rook) |
+| [3360-stone-removal-game](https://github.com/yashikaarora09/Leetcode/tree/master/3360-stone-removal-game) |
 ## Bracket Sequences
 |  |
 | ------- |
