@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/yashikaarora09/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1528-shuffle-string](https://github.com/yashikaarora09/Leetcode/tree/master/1528-shuffle-string) |
 | [1534-count-good-triplets](https://github.com/yashikaarora09/Leetcode/tree/master/1534-count-good-triplets) |
+| [1539-kth-missing-positive-number](https://github.com/yashikaarora09/Leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1833-maximum-ice-cream-bars](https://github.com/yashikaarora09/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [1882-process-tasks-using-servers](https://github.com/yashikaarora09/Leetcode/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/yashikaarora09/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0300-longest-increasing-subsequence](https://github.com/yashikaarora09/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0888-fair-candy-swap](https://github.com/yashikaarora09/Leetcode/tree/master/0888-fair-candy-swap) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/yashikaarora09/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1539-kth-missing-positive-number](https://github.com/yashikaarora09/Leetcode/tree/master/1539-kth-missing-positive-number) |
 ## Math
 |  |
 | ------- |
