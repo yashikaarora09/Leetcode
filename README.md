@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/yashikaarora09/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/yashikaarora09/Leetcode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/yashikaarora09/Leetcode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/yashikaarora09/Leetcode/tree/master/1140-stone-game-ii) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0476-number-complement](https://github.com/yashikaarora09/Leetcode/tree/master/0476-number-complement) |
+| [0672-bulb-switcher-ii](https://github.com/yashikaarora09/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/yashikaarora09/Leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Stack
 |  |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/yashikaarora09/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0655-print-binary-tree](https://github.com/yashikaarora09/Leetcode/tree/master/0655-print-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/yashikaarora09/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/yashikaarora09/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -280,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0655-print-binary-tree](https://github.com/yashikaarora09/Leetcode/tree/master/0655-print-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/yashikaarora09/Leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
