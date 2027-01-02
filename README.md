@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0888-fair-candy-swap](https://github.com/yashikaarora09/Leetcode/tree/master/0888-fair-candy-swap) |
 | [0953-verifying-an-alien-dictionary](https://github.com/yashikaarora09/Leetcode/tree/master/0953-verifying-an-alien-dictionary) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/yashikaarora09/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1796-second-largest-digit-in-a-string](https://github.com/yashikaarora09/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/yashikaarora09/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/yashikaarora09/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/yashikaarora09/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0953-verifying-an-alien-dictionary](https://github.com/yashikaarora09/Leetcode/tree/master/0953-verifying-an-alien-dictionary) |
 | [1021-remove-outermost-parentheses](https://github.com/yashikaarora09/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1528-shuffle-string](https://github.com/yashikaarora09/Leetcode/tree/master/1528-shuffle-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/yashikaarora09/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/yashikaarora09/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/yashikaarora09/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/yashikaarora09/Leetcode/tree/master/2262-total-appeal-of-a-string) |
